@@ -1,0 +1,17 @@
+[general]
+name=LLM-GeoAssistant
+description=Plugin para QGIS que integra modelos de linguagem (LLMs) ao ambiente SIG para análise geoespacial assistida por IA. Suporta Gemini, Claude, OpenAI, DeepSeek, Groq, Mistral, Together AI e APIs locais.
+about=O LLM-GeoAssistant integra modelos de linguagem de grande escala (LLMs) diretamente ao QGIS. O modelo conhece as camadas carregadas, metadados, dados de amostra e o histórico da conversa, respondendo com sugestões contextualizadas e código PyQGIS executável. Inclui autocorreção automática de código, histórico persistente entre sessões, métricas de qualidade das execuções e suporte a APIs locais para uso sem transmissão de dados pela internet. Compatível com Qt5 (QGIS 3.x) e Qt6 (QGIS 4.x).
+icon=icon.png
+qgisMinimumVersion=3.16
+qgisMaximumVersion=4.99
+version=1.2.16
+author=Tiago José M Silva
+email=20240619@novaims.unl.pt
+category=Analysis
+tags=ai,llm,gemini,claude,openai,groq,analysis,geospatial,python,assistant,geoai
+homepage=
+tracker=
+repository=
+experimental=False
+deprecated=False
